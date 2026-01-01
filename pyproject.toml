@@ -1,0 +1,14 @@
+[project]
+name = "semantic-cache"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.13.2",
+    "pandas>=2.3.3",
+    "pyspellchecker>=0.8.4",
+    "sentence-transformers>=5.2.0",
+    "torch>=2.9.1",
+    "transformers>=4.57.3",
+]

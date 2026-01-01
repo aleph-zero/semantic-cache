@@ -1,0 +1,31 @@
+{
+  "queries": [
+    { "question": "How do I pay my taxes?", "target_seed_index": 5 },
+    { "question": "How do I prepare my taxes before filing?", "target_seed_index": 3 },
+    { "question": "What paperwork do I need to file my taxes?", "target_seed_index": 2 },
+    { "question": "How do I file taxes online?", "target_seed_index": 1 },
+    { "question": "How can I get more time to file my taxes?", "target_seed_index": 6 },
+
+    { "question": "What's the best way to combine two dicts in Python?", "target_seed_index": 7 },
+    { "question": "How do I merge dicts in Python 3.9 using the pipe operator?", "target_seed_index": 8 },
+    { "question": "How do I merge dict a and dict b without mutating either?", "target_seed_index": 9 },
+    { "question": "How do I merge dicts but keep the first dict's values on conflicts?", "target_seed_index": 11 },
+    { "question": "How do I merge multiple dictionaries in Python?", "target_seed_index": 12 },
+
+    { "question": "How do I URL-encode query params in Python requests?", "target_seed_index": 15 },
+    { "question": "How do I percent-encode query parameters in Python?", "target_seed_index": 17 },
+    { "question": "How do I pass multiple values for the same query key in Python?", "target_seed_index": 19 },
+    { "question": "How do I turn a dict into a query string in Python?", "target_seed_index": 18 },
+    { "question": "How do I add query params to an existing URL safely?", "target_seed_index": 20 },
+
+    { "question": "Can Ingress route directly to pods in Kubernetes?", "target_seed_index": 21 },
+    { "question": "Do I need a Service for an Ingress backend?", "target_seed_index": 22 },
+    { "question": "How does Ingress route traffic inside the cluster?", "target_seed_index": 25 },
+    { "question": "What does an Ingress point to in Kubernetes?", "target_seed_index": 24 },
+
+    { "question": "How do I add trace_id and span_id to my logs with OpenTelemetry?", "target_seed_index": 27 },
+    { "question": "How do I correlate logs and traces using OTel IDs?", "target_seed_index": 28 },
+    { "question": "How do I inject trace/span IDs into Python structured logs?", "target_seed_index": 29 },
+    { "question": "How do I put trace IDs into Logback logs in Java with OTel?", "target_seed_index": 31 }
+  ]
+}

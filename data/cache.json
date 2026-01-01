@@ -1,0 +1,111 @@
+{
+  "entries": [
+    {
+      "key": "How do I merge two dictionaries in Python?",
+      "value": "In Python 3.9+, merge dicts with c = a | b. You can also do c = {**a, **b} to create a new dict."
+    },
+    {
+      "key": "How do I merge two dictionaries in Python 3.9+?",
+      "value": "Use the union operator: merged = a | b. If keys overlap, values from b take precedence."
+    },
+    {
+      "key": "How do I combine two dicts in Python without modifying either?",
+      "value": "Use a new dict: merged = {**a, **b} (or a | b in Python 3.9+) so inputs remain unchanged."
+    },
+    {
+      "key": "How do I update one dict with another dict in Python?",
+      "value": "Use a.update(b) to modify a in place. Existing keys are overwritten by values from b."
+    },
+    {
+      "key": "How do I merge dictionaries but keep values from the first dict on conflicts?",
+      "value": "Reverse the merge order: merged = {**b, **a} so a wins on key collisions."
+    },
+    {
+      "key": "How do I merge multiple dictionaries in Python?",
+      "value": "You can chain merges with {**a, **b, **c} or use functools.reduce with the | operator in Python 3.9+."
+    },
+    {
+      "key": "How do I merge two dictionaries and detect key collisions?",
+      "value": "Compute overlapping keys with a.keys() & b.keys(), then merge with {**a, **b} (or a | b) and handle conflicts as needed."
+    },
+
+    {
+      "key": "How do I encode query parameters in Python for an HTTP request?",
+      "value": "Use urllib.parse.urlencode or pass params={...} to requests so it performs proper percent-encoding."
+    },
+    {
+      "key": "How do I URL-encode query parameters using requests in Python?",
+      "value": "Pass params={'k':'v'} to requests.get(url, params=params) and it will encode the query string for you."
+    },
+    {
+      "key": "How do I build a URL with a query string in Python?",
+      "value": "Use urllib.parse.urlencode to create the query string and append it to the base URL, or use requests params."
+    },
+    {
+      "key": "How do I percent-encode query parameters in Python?",
+      "value": "Use urllib.parse.urlencode; it will percent-escape reserved characters according to URL rules."
+    },
+    {
+      "key": "How do I encode a dict into URL query parameters in Python?",
+      "value": "Convert the dict with urllib.parse.urlencode(params) or pass it as requests params; both produce a proper query string."
+    },
+    {
+      "key": "How do I encode query params when a key has multiple values?",
+      "value": "Use urlencode with doseq=True or pass a list of tuples so repeated keys are encoded correctly."
+    },
+    {
+      "key": "How do I safely add query parameters to an existing URL in Python?",
+      "value": "Parse the URL with urllib.parse.urlsplit, merge existing params, then rebuild it with urlunsplit."
+    },
+
+    {
+      "key": "Can a Kubernetes Ingress route traffic directly to a Pod, or only to a Service?",
+      "value": "Ingress typically routes to a Service, and the Service routes to Pods. Direct-to-Pod routing is not the standard model."
+    },
+    {
+      "key": "Does Kubernetes Ingress require a Service backend?",
+      "value": "In most setups, yes: Ingress points to a Service, which selects and load-balances traffic across Pods."
+    },
+    {
+      "key": "Can an Ingress point to endpoints/pods without a Service?",
+      "value": "Usually Ingress targets Services; bypassing Services is uncommon and controller-specific if supported at all."
+    },
+    {
+      "key": "What does an Ingress route to in Kubernetes?",
+      "value": "Ingress routes external HTTP(S) traffic to Services inside the cluster; those Services then route to Pods."
+    },
+    {
+      "key": "How does Kubernetes Ingress send traffic to Pods?",
+      "value": "Ingress forwards to a Service, and the Service selects Pods via labels and forwards traffic to them."
+    },
+    {
+      "key": "Ingress backend: pod vs service — what is supported?",
+      "value": "The typical supported backend is a Service; direct Pod backends are generally not supported by the Ingress API."
+    },
+
+    {
+      "key": "How do I include OpenTelemetry trace ID and span ID in logs?",
+      "value": "Read trace_id and span_id from the current span context and add them as fields in your log formatter or middleware."
+    },
+    {
+      "key": "How can I correlate logs with traces using OpenTelemetry?",
+      "value": "Include trace_id/span_id in each log record so you can pivot from logs to the corresponding trace in your backend."
+    },
+    {
+      "key": "How do I inject OTel trace/span IDs into structured logs?",
+      "value": "Enrich your structured logging context with values from the active span; many SDKs expose helpers for this."
+    },
+    {
+      "key": "How do I add trace_id and span_id to Python logs with OpenTelemetry?",
+      "value": "Use a logging filter/formatter that reads the current span context and adds trace_id/span_id fields to LogRecord."
+    },
+    {
+      "key": "How do I add trace and span IDs to Logback logs in Java?",
+      "value": "Use MDC to store trace_id/span_id from the active context, then reference MDC keys in your Logback pattern."
+    },
+    {
+      "key": "What’s the best way to propagate trace context into logs?",
+      "value": "Ensure your request context carries the active span and your logger reads it per-request to add IDs automatically."
+    }
+  ]
+}
